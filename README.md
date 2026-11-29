@@ -193,7 +193,7 @@
 | [deploy-to-vercel](https://github.com/initmartin-alt/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/deploy-to-vercel/SKILL.md) | Deploy applications and websites to Vercel. Use when the user requests deployment actions like "deploy my app", "deploy and give me the link", "push this live", or "create a preview deployment". | inbox | saved | 5a37a6329f | vercel-labs/agent-skills |
 | [vercel-react-best-practices](https://github.com/initmartin-alt/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices/SKILL.md) | React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements. | inbox | saved | 5a37a6329f | vercel-labs/agent-skills |
 
-最近检查（北京时间）：2026-11-29 · 来源仓库：19 · 异常：0
+最近检查（北京时间）：2026-11-30 · 来源仓库：19 · 异常：0
 
 ## 常用包
 
