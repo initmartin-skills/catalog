@@ -5029,6 +5029,557 @@
         "2026-11-29T06:01:24Z",
         "main"
       ]
+    },
+    "1477418447": {
+      "id": 1477418447,
+      "full_name": "initmartin-alt/obsidian-kanban",
+      "upstream": "community-archive/obsidian-kanban",
+      "head": "5134c05ad9a7861f551cd15d57cf50db8394901a",
+      "skills": [],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/obsidian-kanban",
+        "2026-11-30T05:44:19Z",
+        "2026-11-30T05:43:44Z",
+        "main"
+      ]
+    },
+    "1477437618": {
+      "id": 1477437618,
+      "full_name": "initmartin-alt/emil-skills",
+      "upstream": "emilkowalski/skills",
+      "head": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "skills": [
+        {
+          "id": "gh-1477437618-46dedce3a5532899",
+          "repository_id": 1477437618,
+          "blob_sha": "2ab54f8a9edda2cf679fc830ab7fab874320fc00",
+          "extracted": {
+            "name": "animate-expo",
+            "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web a"
+          },
+          "metadata_error": null,
+          "name": "animate-expo",
+          "summary": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web a",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/animate-expo",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-9d11dfc9185a8841",
+          "repository_id": 1477437618,
+          "blob_sha": "69338805e0ea1c77d6f4c1987d516f46b1657819",
+          "extracted": {
+            "name": "animate",
+            "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations."
+          },
+          "metadata_error": null,
+          "name": "animate",
+          "summary": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/animate",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-29dd0b4fc3273f45",
+          "repository_id": 1477437618,
+          "blob_sha": "c7dd441dde8d597c877e851ed9f9601249351591",
+          "extracted": {
+            "name": "animation-performance",
+            "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing m"
+          },
+          "metadata_error": null,
+          "name": "animation-performance",
+          "summary": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing m",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/animation-performance",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-b341bcf3e73084e5",
+          "repository_id": 1477437618,
+          "blob_sha": "e976138ced9ba6e9ecc3d65236c9ec24b753d9c0",
+          "extracted": {
+            "name": "animation-vocabulary",
+            "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one."
+          },
+          "metadata_error": null,
+          "name": "animation-vocabulary",
+          "summary": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without knowing its name and wants the right word to prompt an AI or designer with. For naming an effect, not designing or building one.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/animation-vocabulary",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-e92e3951f005eb04",
+          "repository_id": 1477437618,
+          "blob_sha": "97ec82d4ef630ff7f6f2fd283dc04702a63fcea4",
+          "extracted": {
+            "name": "apple-design",
+            "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
+          },
+          "metadata_error": null,
+          "name": "apple-design",
+          "summary": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/apple-design",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-1a5b07251610cb39",
+          "repository_id": 1477437618,
+          "blob_sha": "2fe1a76a2e06e05dc12381e2d4ad6d740749e99f",
+          "extracted": {
+            "name": "ask-emil",
+            "description": "Ask which skill or flow fits your situation. A router over the skills in this repo."
+          },
+          "metadata_error": null,
+          "name": "ask-emil",
+          "summary": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/ask-emil",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-4819c7252c7b1b40",
+          "repository_id": 1477437618,
+          "blob_sha": "368752157d59c75e7374f84406e26755f35ac8d8",
+          "extracted": {
+            "name": "ask-sonner",
+            "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode."
+          },
+          "metadata_error": null,
+          "name": "ask-sonner",
+          "summary": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/ask-sonner",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-c86ff24fc52d9e2b",
+          "repository_id": 1477437618,
+          "blob_sha": "52be42ffb02f252e889b8ac3a45b97d9f7a0c36c",
+          "extracted": {
+            "name": "break-ui",
+            "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use r"
+          },
+          "metadata_error": null,
+          "name": "break-ui",
+          "summary": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use r",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/break-ui",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-dc4623c01985d3cb",
+          "repository_id": 1477437618,
+          "blob_sha": "965f7b1ee991adbbc301401cf2f6f6890b247572",
+          "extracted": {
+            "name": "choreograph",
+            "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + conten"
+          },
+          "metadata_error": null,
+          "name": "choreograph",
+          "summary": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside a container, a multi-step flow, an element leaving while its siblings close the gap, a morph between rich states, or any interaction with several moving parts (icon + background + lines, panel + conten",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/choreograph",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-a562cc42a73a1ea5",
+          "repository_id": 1477437618,
+          "blob_sha": "5155a4bf33e99028645dbdad4c049a3d209b1f21",
+          "extracted": {
+            "name": "emil-design-eng",
+            "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits."
+          },
+          "metadata_error": null,
+          "name": "emil-design-eng",
+          "summary": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/emil-design-eng",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-f9e6068d22145371",
+          "repository_id": 1477437618,
+          "blob_sha": "8a72a1931e82d21ae24cd00834f4f0aaebf58a60",
+          "extracted": {
+            "name": "find-animation-opportunities",
+            "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead."
+          },
+          "metadata_error": null,
+          "name": "find-animation-opportunities",
+          "summary": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/find-animation-opportunities",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-a337a8ff21ced05b",
+          "repository_id": 1477437618,
+          "blob_sha": "94c0e891ff6dc4479eca3c5582b34b6d591d76dd",
+          "extracted": {
+            "name": "gestures",
+            "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, "
+          },
+          "metadata_error": null,
+          "name": "gestures",
+          "summary": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, ",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/gestures",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-e27c4dcf3ee12c7b",
+          "repository_id": 1477437618,
+          "blob_sha": "fb85fcc8c1707010ac0c64250d8a56ed0a68fe2d",
+          "extracted": {
+            "name": "improve-animations",
+            "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
+          },
+          "metadata_error": null,
+          "name": "improve-animations",
+          "summary": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/improve-animations",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-f69b07a7841c7c0d",
+          "repository_id": 1477437618,
+          "blob_sha": "9ea9da36bf557e063723df8641ce6b56594170d4",
+          "extracted": {
+            "name": "learn-taste",
+            "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
+          },
+          "metadata_error": null,
+          "name": "learn-taste",
+          "summary": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/learn-taste",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-eabe3d678c3517ae",
+          "repository_id": 1477437618,
+          "blob_sha": "b97d73d9bd5f6b283b03588b852b7a2ad3764673",
+          "extracted": {
+            "name": "mobile-native",
+            "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or review"
+          },
+          "metadata_error": null,
+          "name": "mobile-native",
+          "summary": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or review",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/mobile-native",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-4f32095d1023d665",
+          "repository_id": 1477437618,
+          "blob_sha": "0daa705dd8e988bebedbb9f5383667c421273c7e",
+          "extracted": {
+            "name": "pick-ui-library",
+            "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling."
+          },
+          "metadata_error": null,
+          "name": "pick-ui-library",
+          "summary": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/pick-ui-library",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-84a1008e749a77d6",
+          "repository_id": 1477437618,
+          "blob_sha": "56a648d217a8665f2acdf9d6f6a21bbfb5a325f3",
+          "extracted": {
+            "name": "prototype",
+            "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right."
+          },
+          "metadata_error": null,
+          "name": "prototype",
+          "summary": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/prototype",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-5212032c828bafe7",
+          "repository_id": 1477437618,
+          "blob_sha": "ccd6070c53575a9e96995de805eee9ad7d81bc58",
+          "extracted": {
+            "name": "remove-animations",
+            "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportu"
+          },
+          "metadata_error": null,
+          "name": "remove-animations",
+          "summary": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportu",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/remove-animations",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-29a234581dad6fed",
+          "repository_id": 1477437618,
+          "blob_sha": "70bb73c016d0dafc28c03272a205cd97ece9f06d",
+          "extracted": {
+            "name": "review-animations",
+            "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
+          },
+          "metadata_error": null,
+          "name": "review-animations",
+          "summary": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/review-animations",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1477437618-fe1205f916e5047f",
+          "repository_id": 1477437618,
+          "blob_sha": "9fdf55eaf5f490da0c5712a3fdcdfb30195c9fc0",
+          "extracted": {
+            "name": "write-swift",
+            "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing."
+          },
+          "metadata_error": null,
+          "name": "write-swift",
+          "summary": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "emilkowalski/skills",
+          "fork": "initmartin-alt/emil-skills",
+          "path": "skills/write-swift",
+          "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/emil-skills",
+        "2026-11-29T17:58:00Z",
+        "2026-11-30T06:07:06Z",
+        "main"
+      ]
     }
   }
 }
