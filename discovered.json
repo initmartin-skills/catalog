@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-01",
+  "checked_date": "2026-12-02",
   "repositories": {
     "1467196281": {
       "id": 1467196281,
@@ -6680,6 +6680,183 @@
         "initmartin-alt/impeccable",
         "2026-12-01T00:57:28Z",
         "2026-12-01T01:07:34Z",
+        "main"
+      ]
+    },
+    "1479294641": {
+      "id": 1479294641,
+      "full_name": "initmartin-alt/muse-tan",
+      "upstream": "nyanshiba/muse-tan",
+      "head": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+      "skills": [
+        {
+          "id": "gh-1479294641-5998485ddf62c620",
+          "repository_id": 1479294641,
+          "blob_sha": "213eb047e415818796e72a49082a59bc51647b61",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "instagram_collection_media",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/instagram_collection_media",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-9f30779de8cd1c8c",
+          "repository_id": 1479294641,
+          "blob_sha": "9461df1b93acee12ce91399967c600fa54ac6c29",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "ios_pdf_reading",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/ios_pdf_reading",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-7efb7791828105c2",
+          "repository_id": 1479294641,
+          "blob_sha": "25451ca31d17050af897bf0d8b9c08e08bba7b3d",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "muse_mail_watcher",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/muse_mail_watcher",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-66bbad038f3b6a9e",
+          "repository_id": 1479294641,
+          "blob_sha": "944543b24ffacc4a31a9b8fccb55ea572992d374",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "opencode_delegation",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/opencode_delegation",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-57db603149944d64",
+          "repository_id": 1479294641,
+          "blob_sha": "efcd44909064884546647dcc9c1837b6a8f59f52",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "pending_box",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/pending_box",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-6cc07b6623a5578b",
+          "repository_id": 1479294641,
+          "blob_sha": "bf5b2862797c23f9facd2a50b1424800c084df26",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "space_live_data",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/space_live_data",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1479294641-a5a2bdab05927502",
+          "repository_id": 1479294641,
+          "blob_sha": "e86b325af34a62ca57cf0bbf571d4b71531c5b26",
+          "extracted": {},
+          "metadata_error": null,
+          "name": "x_post_fetch",
+          "summary": "Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nyanshiba/muse-tan",
+          "fork": "initmartin-alt/muse-tan",
+          "path": "workspace/custom-skills/x_post_fetch",
+          "commit": "d933b691d4555c32b594f914236bef70e7cd9c0e",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/muse-tan",
+        "2026-11-29T16:47:53Z",
+        "2026-12-01T12:39:22Z",
         "main"
       ]
     }
