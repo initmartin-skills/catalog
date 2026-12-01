@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-11-30",
+  "checked_date": "2026-12-01",
   "repositories": {
     "1467196281": {
       "id": 1467196281,
@@ -5578,6 +5578,1108 @@
         "initmartin-alt/emil-skills",
         "2026-11-29T17:58:00Z",
         "2026-11-30T06:07:06Z",
+        "main"
+      ]
+    },
+    "1478637388": {
+      "id": 1478637388,
+      "full_name": "initmartin-alt/Reims-Go",
+      "upstream": "Nwflower/Reims-Go",
+      "head": "f622a3a5b0985cf65d9a751be81845a624ed22d3",
+      "skills": [],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/Reims-Go",
+        "2026-12-01T00:48:18Z",
+        "2026-12-01T01:05:29Z",
+        "main"
+      ]
+    },
+    "1478638454": {
+      "id": 1478638454,
+      "full_name": "initmartin-alt/awesome-design-md",
+      "upstream": "VoltAgent/awesome-design-md",
+      "head": "fcc70284932276d085f01ef9f83edde90b1258cb",
+      "skills": [],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/awesome-design-md",
+        "2026-10-28T15:45:40Z",
+        "2026-12-01T01:06:55Z",
+        "main"
+      ]
+    },
+    "1478638727": {
+      "id": 1478638727,
+      "full_name": "initmartin-alt/ui-ux-pro-max-skill",
+      "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "head": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+      "skills": [
+        {
+          "id": "gh-1478638727-e2a4f126c87760a7",
+          "repository_id": 1478638727,
+          "blob_sha": "79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b",
+          "extracted": {
+            "name": "banner-design",
+            "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage."
+          },
+          "metadata_error": null,
+          "name": "banner-design",
+          "summary": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/banner-design",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-5d741ed8256c55c8",
+          "repository_id": 1478638727,
+          "blob_sha": "3eddf309084e6c4493fa19a6b31e755703ba5e86",
+          "extracted": {
+            "name": "brand",
+            "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides."
+          },
+          "metadata_error": null,
+          "name": "brand",
+          "summary": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/brand",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-f0b90bc5992fda92",
+          "repository_id": 1478638727,
+          "blob_sha": "804e553325fedc49dd7e75c30c6cffeebaa6650b",
+          "extracted": {
+            "name": "design-system",
+            "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations."
+          },
+          "metadata_error": null,
+          "name": "design-system",
+          "summary": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/design-system",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-c488ca8fe826cf5b",
+          "repository_id": 1478638727,
+          "blob_sha": "56d809dd879986f505c6ee98d69860bdeb955faf",
+          "extracted": {
+            "name": "design",
+            "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, socia"
+          },
+          "metadata_error": null,
+          "name": "design",
+          "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, socia",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/design",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-f9ed6474d8727235",
+          "repository_id": 1478638727,
+          "blob_sha": "52d345d1f4ab5fde70b38fdd0601ad42ef0449f1",
+          "extracted": {
+            "name": "slides",
+            "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+          },
+          "metadata_error": null,
+          "name": "slides",
+          "summary": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/slides",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-2b213cb6cb187deb",
+          "repository_id": 1478638727,
+          "blob_sha": "b5a9acb9643e10b3629c0b9cac7e616c1080b597",
+          "extracted": {
+            "name": "ui-styling",
+            "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications."
+          },
+          "metadata_error": null,
+          "name": "ui-styling",
+          "summary": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/ui-styling",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-fa8b0c2ef9a46c2d",
+          "repository_id": 1478638727,
+          "blob_sha": "64366d50b96911a3d9f29d898371fa4b29d28c3e",
+          "extracted": {
+            "name": "ui-ux-pro-max",
+            "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks."
+          },
+          "metadata_error": null,
+          "name": "ui-ux-pro-max",
+          "summary": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": ".claude/skills/ui-ux-pro-max",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-657363cce3c56299",
+          "repository_id": 1478638727,
+          "blob_sha": "79fa5ee1884ce1b9f76627a1bea073d3dd67ee7b",
+          "extracted": {
+            "name": "banner-design",
+            "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage."
+          },
+          "metadata_error": null,
+          "name": "banner-design",
+          "summary": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/banner-design",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-3ff10e20de569f9e",
+          "repository_id": 1478638727,
+          "blob_sha": "3eddf309084e6c4493fa19a6b31e755703ba5e86",
+          "extracted": {
+            "name": "brand",
+            "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides."
+          },
+          "metadata_error": null,
+          "name": "brand",
+          "summary": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/brand",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-418edc99276f7056",
+          "repository_id": 1478638727,
+          "blob_sha": "804e553325fedc49dd7e75c30c6cffeebaa6650b",
+          "extracted": {
+            "name": "design-system",
+            "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations."
+          },
+          "metadata_error": null,
+          "name": "design-system",
+          "summary": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/design-system",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-0cee76942e1c5bcf",
+          "repository_id": 1478638727,
+          "blob_sha": "56d809dd879986f505c6ee98d69860bdeb955faf",
+          "extracted": {
+            "name": "design",
+            "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, socia"
+          },
+          "metadata_error": null,
+          "name": "design",
+          "summary": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, socia",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/design",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-dd7e00effdbd26a1",
+          "repository_id": 1478638727,
+          "blob_sha": "52d345d1f4ab5fde70b38fdd0601ad42ef0449f1",
+          "extracted": {
+            "name": "slides",
+            "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+          },
+          "metadata_error": null,
+          "name": "slides",
+          "summary": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/slides",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638727-edf89e39b945f72a",
+          "repository_id": 1478638727,
+          "blob_sha": "b5a9acb9643e10b3629c0b9cac7e616c1080b597",
+          "extracted": {
+            "name": "ui-styling",
+            "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications."
+          },
+          "metadata_error": null,
+          "name": "ui-styling",
+          "summary": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components (dialogs, dropdowns, forms, tables), customizing themes and colors, implementing dark mode, generating visual designs and posters, or establishing consistent styling patterns across applications.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "fork": "initmartin-alt/ui-ux-pro-max-skill",
+          "path": "cli/assets/skills/ui-styling",
+          "commit": "8dcc92c1970fa40d204dcdcce42bda9862371501",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/ui-ux-pro-max-skill",
+        "2026-11-30T07:04:38Z",
+        "2026-12-01T01:07:14Z",
+        "main"
+      ]
+    },
+    "1478638978": {
+      "id": 1478638978,
+      "full_name": "initmartin-alt/impeccable",
+      "upstream": "pbakaus/impeccable",
+      "head": "e133001fee028d577d3640aecc107f4d6805cf34",
+      "skills": [
+        {
+          "id": "gh-1478638978-55ca061faed5c67b",
+          "repository_id": 1478638978,
+          "blob_sha": "30bd0e19f9b89f5d45b56ccab4197df2d7d1fbeb",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".agent/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-5581c4bd8aafa653",
+          "repository_id": 1478638978,
+          "blob_sha": "b079b8ac584c4029c3cf8ef71e026b399cc88d47",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".agents/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-9e32b1e65011b005",
+          "repository_id": 1478638978,
+          "blob_sha": "c42ad166e38226587f4626a0b785b9288ae03cb3",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md)."
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".claude/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-ddc7aa7140fdb2cc",
+          "repository_id": 1478638978,
+          "blob_sha": "1ce67938c3cf0b5e796ad83920a305dff80ff345",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".cursor/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-e5b6b2a96924dd9d",
+          "repository_id": 1478638978,
+          "blob_sha": "25c7577d0df67a26faef757bdc53b9aa647109ea",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".devin/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-241f7e324bf129bb",
+          "repository_id": 1478638978,
+          "blob_sha": "a5f21ed03afb647e9efcf12497b731d319aec25f",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".dsh/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-36e88e0254ce2a2a",
+          "repository_id": 1478638978,
+          "blob_sha": "d5741bd5a8808c8dc915960f155be4c39638dc77",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".gemini/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-d453b1efe2351204",
+          "repository_id": 1478638978,
+          "blob_sha": "692f0058916bf355a18baedcdb62dce80eb2326d",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".github/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-a4abcb4deecdbfa3",
+          "repository_id": 1478638978,
+          "blob_sha": "d9b9c8d3e41085360b39774e02a38a3c56a9f812",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".grok/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-18a237dc41124ca3",
+          "repository_id": 1478638978,
+          "blob_sha": "102a9764f85644faf776a54dce88366d905bc74e",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".hermes/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-ef32eddde294ef25",
+          "repository_id": 1478638978,
+          "blob_sha": "f26dfe7a254ee6b2d9e3de8cad8d37ef76e80f12",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".kiro/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-3b71df733ad58084",
+          "repository_id": 1478638978,
+          "blob_sha": "afd29ae90251b06ba24d607b54ee94bbc367c359",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".omp/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-66a20d65e3c4e018",
+          "repository_id": 1478638978,
+          "blob_sha": "2ec664f3e8bf13b2b729b72486d12bf057378769",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".opencode/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-c1796906241b386d",
+          "repository_id": 1478638978,
+          "blob_sha": "2af1b3873a8f0c5ec4fa3c63188fac36e15b4ed4",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".pi/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-442b21b2bc702bcf",
+          "repository_id": 1478638978,
+          "blob_sha": "1e6ce4350165a29b55ac6068e34b9d4ebe994395",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".qoder/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-6ae8ce509c2628ac",
+          "repository_id": 1478638978,
+          "blob_sha": "5bb39585f0e9ea059cca31433b660eb6cd0d7c10",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".rovodev/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-57255e72088d5988",
+          "repository_id": 1478638978,
+          "blob_sha": "deb97f0e6db8e0e80f26c6b0800b12ea44140062",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".trae-cn/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-efb6905c85097a20",
+          "repository_id": 1478638978,
+          "blob_sha": "b10a62b3a72cf68ae2c7968d489b19246f2b727b",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".trae/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-2083dcf7d97d39b8",
+          "repository_id": 1478638978,
+          "blob_sha": "d4b2954f0b8bfa2f650a525c2d47368161cac2e4",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".veto/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-d9c1740f2a9db044",
+          "repository_id": 1478638978,
+          "blob_sha": "930b570a8b0b6fcdf5ca9e4632a8612010b69cc8",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": ".vibe/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-2f663b2ecd611ea2",
+          "repository_id": 1478638978,
+          "blob_sha": "ff9d30d54d1a80bb960eb3646ba83725866c1241",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "cursor-plugin/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-923597a228454f79",
+          "repository_id": 1478638978,
+          "blob_sha": "4fd3180d32ecab8d2e222e1a58177993143c8217",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md)."
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "plugin/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-3fd738e149af1c99",
+          "repository_id": 1478638978,
+          "blob_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+          "extracted": {
+            "name": "impeccable",
+            "description": "fixture"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "fixture",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-3ff2c6aed6e90cd9",
+          "repository_id": 1478638978,
+          "blob_sha": "85c84418d3254c04a93409afff4e39abe9850a5b",
+          "extracted": {
+            "name": "audit",
+            "description": "a user-authored audit skill"
+          },
+          "metadata_error": null,
+          "name": "audit",
+          "summary": "a user-authored audit skill",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "tests/oracle/workspaces/ctx-pin/.claude/skills/audit",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-7753cbb43bdad465",
+          "repository_id": 1478638978,
+          "blob_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+          "extracted": {
+            "name": "impeccable",
+            "description": "fixture"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "fixture",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-f7adacc3d03ada54",
+          "repository_id": 1478638978,
+          "blob_sha": "5502476132bbe0c55a7783ed716b2332ce33a148",
+          "extracted": {
+            "name": "impeccable",
+            "description": "fixture"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "fixture",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        },
+        {
+          "id": "gh-1478638978-e6f11cee33716ca4",
+          "repository_id": 1478638978,
+          "blob_sha": "788111f315b9a3a25b073d5caf28d52ce86e9145",
+          "extracted": {
+            "name": "impeccable",
+            "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo"
+          },
+          "metadata_error": null,
+          "name": "impeccable",
+          "summary": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX review, hierarchy, layout, typography, color, motion, UX copy, accessibility, responsive behavior, edge cases, and capturing or documenting design systems (DESIGN.md, tokens). Also for making bland UI bo",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "pbakaus/impeccable",
+          "fork": "initmartin-alt/impeccable",
+          "path": "workspace/custom-skills/impeccable",
+          "commit": "e133001fee028d577d3640aecc107f4d6805cf34",
+          "license": "Apache-2.0",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/impeccable",
+        "2026-12-01T00:57:28Z",
+        "2026-12-01T01:07:34Z",
         "main"
       ]
     }
