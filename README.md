@@ -260,7 +260,7 @@
 | [ios_pdf_reading](https://github.com/initmartin-alt/muse-tan/blob/d933b691d4555c32b594f914236bef70e7cd9c0e/workspace/custom-skills/ios_pdf_reading/SKILL.md) | Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory. | inbox | saved | d933b691d4 | nyanshiba/muse-tan |
 | [x_post_fetch](https://github.com/initmartin-alt/muse-tan/blob/d933b691d4555c32b594f914236bef70e7cd9c0e/workspace/custom-skills/x_post_fetch/SKILL.md) | Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory. | inbox | saved | d933b691d4 | nyanshiba/muse-tan |
 
-最近检查（北京时间）：2026-12-02 · 来源仓库：26 · 异常：0
+最近检查（北京时间）：2026-12-03 · 来源仓库：26 · 异常：0
 
 ## 常用包
 
