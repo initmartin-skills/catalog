@@ -262,7 +262,7 @@
 | [appllama-usage](https://github.com/initmartin-alt/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-usage/SKILL.md) | Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying onboarding/paywall/feature flows, improving an existing screen, or whenever an appllama_* / search_apps / list_app_screens tool is available. Covers the tool map, pagination, expiring media, and the full bu | inbox | saved | 7682d2c382 | Appllama/appllama-skills |
 | [appllama-app-design-skill](https://github.com/initmartin-alt/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-app-design-skill/SKILL.md) | Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived performance. Enforces Apple HIG fidelity, semantic colors, native controls, anti-slop discipline, navigation semantics (push vs replace, modal vs sheet vs overlay, the one-way doors where back must not exist), pu | inbox | saved | 7682d2c382 | Appllama/appllama-skills |
 
-最近检查（北京时间）：2026-12-05 · 来源仓库：27 · 异常：0
+最近检查（北京时间）：2026-12-06 · 来源仓库：27 · 异常：0
 
 ## 常用包
 
