@@ -6927,6 +6927,63 @@
         "2026-12-04T18:48:33Z",
         "main"
       ]
+    },
+    "1485370748": {
+      "id": 1485370748,
+      "full_name": "initmartin-alt/Graft",
+      "upstream": "GreenglassT/Graft",
+      "head": "3314a8888bd1122cb50b6fe400ec169121aa1272",
+      "skills": [],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/Graft",
+        "2026-12-05T22:26:04Z",
+        "2026-12-06T04:04:04Z",
+        "main"
+      ]
+    },
+    "1485370916": {
+      "id": 1485370916,
+      "full_name": "initmartin-alt/last30days-skill",
+      "upstream": "mvanhorn/last30days-skill",
+      "head": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+      "skills": [
+        {
+          "id": "gh-1485370916-6fafec31a812fbc7",
+          "repository_id": 1485370916,
+          "blob_sha": "2b8f766f201ca240f87cf7601aee405863ad66a1",
+          "extracted": {
+            "name": "last30days",
+            "description": "Research the last 30 days; doctor diagnoses broken sources."
+          },
+          "metadata_error": null,
+          "name": "last30days",
+          "summary": "Research the last 30 days; doctor diagnoses broken sources.",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "mvanhorn/last30days-skill",
+          "fork": "initmartin-alt/last30days-skill",
+          "path": "skills/last30days",
+          "commit": "f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/last30days-skill",
+        "2026-12-05T06:27:41Z",
+        "2026-12-06T04:04:22Z",
+        "main"
+      ]
     }
   }
 }

@@ -261,8 +261,9 @@
 | [x_post_fetch](https://github.com/initmartin-alt/muse-tan/blob/d933b691d4555c32b594f914236bef70e7cd9c0e/workspace/custom-skills/x_post_fetch/SKILL.md) | Selected skills from the home of Museたん, nyanshiba's partner Muse — a browser-free X thread fetcher connector & skill for Muse, laid out as a mirror of her home directory. | inbox | saved | d933b691d4 | nyanshiba/muse-tan |
 | [appllama-usage](https://github.com/initmartin-alt/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-usage/SKILL.md) | Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying onboarding/paywall/feature flows, improving an existing screen, or whenever an appllama_* / search_apps / list_app_screens tool is available. Covers the tool map, pagination, expiring media, and the full bu | inbox | saved | 7682d2c382 | Appllama/appllama-skills |
 | [appllama-app-design-skill](https://github.com/initmartin-alt/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-app-design-skill/SKILL.md) | Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived performance. Enforces Apple HIG fidelity, semantic colors, native controls, anti-slop discipline, navigation semantics (push vs replace, modal vs sheet vs overlay, the one-way doors where back must not exist), pu | inbox | saved | 7682d2c382 | Appllama/appllama-skills |
+| [last30days](https://github.com/initmartin-alt/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/skills/last30days/SKILL.md) | Research the last 30 days; doctor diagnoses broken sources. | inbox | saved | f9dadcaf17 | mvanhorn/last30days-skill |
 
-最近检查（北京时间）：2026-12-06 · 来源仓库：27 · 异常：0
+最近检查（北京时间）：2026-12-06 · 来源仓库：29 · 异常：0
 
 ## 常用包
 
