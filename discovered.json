@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_date": "2026-12-11",
+  "checked_date": "2026-12-12",
   "repositories": {
     "1467196281": {
       "id": 1467196281,
@@ -6982,6 +6982,63 @@
         "initmartin-alt/last30days-skill",
         "2026-12-05T06:27:41Z",
         "2026-12-06T04:04:22Z",
+        "main"
+      ]
+    },
+    "1492883864": {
+      "id": 1492883864,
+      "full_name": "initmartin-alt/noop",
+      "upstream": "ryanbr/noop",
+      "head": "2a1de7609843b095505274ad6fc811757210be80",
+      "skills": [],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/noop",
+        "2026-10-25T18:36:21Z",
+        "2026-12-11T16:03:29Z",
+        "main"
+      ]
+    },
+    "1493030675": {
+      "id": 1493030675,
+      "full_name": "initmartin-alt/banana3-3d-poster",
+      "upstream": "maobao-ai/banana3-3d-poster",
+      "head": "1985cb27f5a306351f27be22b8b3b25a1000e083",
+      "skills": [
+        {
+          "id": "gh-1493030675-cdb4ee2aea69cc6a",
+          "repository_id": 1493030675,
+          "blob_sha": "e0f85088a79cfb399a42c10de698ede507fc3e1d",
+          "extracted": {
+            "name": "banana3-3d-poster",
+            "description": "Turn ONE flat portrait, product photo, or editorial artwork into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA layer decomposition (max 3 concurrent calls) and HyperFrames 3D multi-plate rendering. Dynamically determines optimal depth planes (N layers), applies selling-point-driven 5-dimension copy & art direction (content, 50 curated commercial fonts, silhouette-aware layout, material-matched styling, and context-driven front/back Z-layer assignment), an"
+          },
+          "metadata_error": null,
+          "name": "banana3-3d-poster",
+          "summary": "Turn ONE flat portrait, product photo, or editorial artwork into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA layer decomposition (max 3 concurrent calls) and HyperFrames 3D multi-plate rendering. Dynamically determines optimal depth planes (N layers), applies selling-point-driven 5-dimension copy & art direction (content, 50 curated commercial fonts, silhouette-aware layout, material-matched styling, and context-driven front/back Z-layer assignment), an",
+          "category": "inbox",
+          "tags": [
+            "auto-imported"
+          ],
+          "upstream": "maobao-ai/banana3-3d-poster",
+          "fork": "initmartin-alt/banana3-3d-poster",
+          "path": ".",
+          "commit": "1985cb27f5a306351f27be22b8b3b25a1000e083",
+          "license": "MIT",
+          "status": "saved",
+          "reviewed_at": null,
+          "customized": false,
+          "used_in": [],
+          "notes": "自动收录；尚未审阅或安装。许可证来自仓库元数据，采用前需核对具体技能。"
+        }
+      ],
+      "available": true,
+      "error": null,
+      "signature": [
+        "initmartin-alt/banana3-3d-poster",
+        "2026-12-11T01:07:35Z",
+        "2026-12-11T18:17:59Z",
         "main"
       ]
     }
