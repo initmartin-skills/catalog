@@ -263,7 +263,7 @@
 | [appllama-app-design-skill](https://github.com/initmartin-alt/appllama-skills/blob/7682d2c38224e35366029dfac57e22d64d17f9f8/skills/appllama-app-design-skill/SKILL.md) | Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived performance. Enforces Apple HIG fidelity, semantic colors, native controls, anti-slop discipline, navigation semantics (push vs replace, modal vs sheet vs overlay, the one-way doors where back must not exist), pu | inbox | saved | 7682d2c382 | Appllama/appllama-skills |
 | [last30days](https://github.com/initmartin-alt/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/skills/last30days/SKILL.md) | Research the last 30 days; doctor diagnoses broken sources. | inbox | saved | f9dadcaf17 | mvanhorn/last30days-skill |
 
-最近检查（北京时间）：2026-12-10 · 来源仓库：29 · 异常：0
+最近检查（北京时间）：2026-12-11 · 来源仓库：29 · 异常：0
 
 ## 常用包
 
