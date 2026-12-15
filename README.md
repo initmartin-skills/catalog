@@ -264,7 +264,7 @@
 | [last30days](https://github.com/initmartin-alt/last30days-skill/blob/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7/skills/last30days/SKILL.md) | Research the last 30 days; doctor diagnoses broken sources. | inbox | saved | f9dadcaf17 | mvanhorn/last30days-skill |
 | [banana3-3d-poster](https://github.com/initmartin-alt/banana3-3d-poster/blob/1985cb27f5a306351f27be22b8b3b25a1000e083/SKILL.md) | Turn ONE flat portrait, product photo, or editorial artwork into a 60fps commercial 3D spatial typography motion poster using Nano Banana 3 native RGBA layer decomposition (max 3 concurrent calls) and HyperFrames 3D multi-plate rendering. Dynamically determines optimal depth planes (N layers), applies selling-point-driven 5-dimension copy & art direction (content, 50 curated commercial fonts, silhouette-aware layout, material-matched styling, and context-driven front/back Z-layer assignment), an | inbox | saved | 1985cb27f5 | maobao-ai/banana3-3d-poster |
 
-最近检查（北京时间）：2026-12-14 · 来源仓库：32 · 异常：0
+最近检查（北京时间）：2026-12-15 · 来源仓库：32 · 异常：0
 
 ## 常用包
 
